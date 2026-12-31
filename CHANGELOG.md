@@ -26,6 +26,15 @@ and this project adheres to
 - Added development environment smoke tests.
 - Added Visual Studio Code workspace settings and extension recommendations.
 - Added EditorConfig for consistent file formatting.
+- Established the modular layered architecture.
+- Added financial domain models and enumerations.
+- Added immutable record and batch validation results.
+- Added custom application exception hierarchy.
+- Defined application service contracts using Python Protocols.
+- Added automated domain model tests.
+- Added system architecture documentation and Mermaid diagrams.
+- Added the initial Architecture Decision Record.
+- Documented the project charter and system requirements.
 
 ### Changed
 
