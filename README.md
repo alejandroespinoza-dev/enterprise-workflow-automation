@@ -122,7 +122,7 @@ flowchart TD
 - [x] Define project scope and preliminary requirements.
 - [x] Create GitHub repository.
 - [x] Configure development environment.
-- [ ] Establish project structure.
+- [x] Establish project structure.
 - [ ] Generate synthetic datasets.
 
 ### Phase 2 - Core Validation Engine
@@ -239,6 +239,13 @@ production credentials.
 
 See [SECURITY.md](SECURITY.md) for security reporting
 guidelines.
+
+## Technical Documentation
+
+- [Project Charter](docs/project_charter.md)
+- [System Requirements](docs/requirements.md)
+- [System Architecture](docs/architecture/architecture.md)
+- [ADR-001: Modular Layered Architecture](docs/architecture/adr/ADR-001-layered-architecture.md)
 
 ## Contributing
 
