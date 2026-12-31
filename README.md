@@ -1,336 +1,227 @@
 
-# Project Name
+# Enterprise Workflow Automation
 
-![Status](https://img.shields.io/badge/Status-In_Development-yellow)
-![License](https://img.shields.io/badge/License-MIT-blue)
+![Status](https://img.shields.io/badge/status-in%20development-orange)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-> A brief description of the project and the business value it provides.
-
----
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Business Problem](#business-problem)
-- [Proposed Solution](#proposed-solution)
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Testing](#testing)
-- [Screenshots](#screenshots)
-- [Performance and Results](#performance-and-results)
-- [Security and Data Privacy](#security-and-data-privacy)
-- [Limitations](#limitations)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-- [Author](#author)
-
----
+A Python-based enterprise automation solution designed to
+streamline financial data processing, business rule validation,
+exception detection, and automated reporting.
 
 ## Overview
 
-Provide a general description of the project, its purpose,
-target audience, and expected business value.
+Enterprise Workflow Automation simulates a corporate financial
+operations environment where analysts must process and validate
+structured financial records before generating operational reports.
 
-### Project Objectives
-
-- Define the main objective.
-- Identify the technical objectives.
-- Establish measurable success criteria.
-
----
+The project focuses on reducing repetitive manual verification
+activities through configurable business rules, automated data
+processing, and structured exception reporting.
 
 ## Business Problem
 
-Describe the real-world business problem that motivated
-the development of this project.
+Manual financial data verification can be time-consuming,
+repetitive, and susceptible to human error.
 
-### Current Challenges
+Common challenges include:
 
-- Challenge 1.
-- Challenge 2.
-- Challenge 3.
-
-### Business Requirements
-
-| ID | Requirement | Priority |
-| --- | --- | --- |
-| BR-001 | Define requirement | High |
-| BR-002 | Define requirement | Medium |
-| BR-003 | Define requirement | Low |
-
----
+- Duplicate financial transactions.
+- Missing required information.
+- Invalid financial amounts.
+- Inconsistent approval statuses.
+- Unsupported currencies.
+- Invalid transaction dates.
+- Missing document references.
+- Limited operational traceability.
 
 ## Proposed Solution
 
-Explain how the system addresses the identified business
-problem and improves the existing process.
+The application will provide a modular automation workflow
+capable of importing, normalizing, validating, and classifying
+financial records.
 
-### Expected Benefits
+The processed results will be exported into structured Excel
+reports containing validation summaries, valid records,
+invalid records, exceptions, and audit information.
 
-- Improved operational efficiency.
-- Reduced manual effort.
-- Improved data accuracy.
-- Increased reliability and maintainability.
+## Planned Features
 
----
+- Excel and CSV file ingestion.
+- Financial data normalization.
+- Configurable business validation rules.
+- Duplicate transaction detection.
+- Multiple validation errors per record.
+- Automated exception reporting.
+- Excel report generation.
+- Processing metrics and audit logs.
+- Reproducible synthetic dataset generation.
+- Command-line interface.
+- Automated software testing.
+- Continuous integration.
+- Performance benchmarking.
 
-## Key Features
+## Planned Technology Stack
 
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-- [ ] Feature 4
-
----
-
-## Technology Stack
-
-| Category | Technology | Purpose |
-| --- | --- | --- |
-| Programming Language | TBD | Core development |
-| Framework | TBD | Application framework |
-| Database | TBD | Data persistence |
-| Testing | TBD | Quality assurance |
-| Infrastructure | TBD | Deployment environment |
-| CI/CD | TBD | Continuous integration |
-
----
-
-## System Architecture
-
-Describe the system architecture, its components,
-responsibilities, and communication mechanisms.
-
-### Architecture Diagram
-
-<!-- Add an architecture diagram here. -->
-
-### Main Components
-
-| Component | Responsibility |
+| Category | Technology |
 | --- | --- |
-| Component 1 | Define responsibility |
-| Component 2 | Define responsibility |
-| Component 3 | Define responsibility |
+| Programming Language | Python 3.12 |
+| Data Processing | Pandas |
+| Excel Reporting | OpenPyXL |
+| Synthetic Data | Faker |
+| Configuration | YAML / PyYAML |
+| Model Validation | Pydantic |
+| Command-Line Interface | Argparse |
+| Logging | Python Logging |
+| Testing | Pytest |
+| Code Quality | Ruff |
+| Continuous Integration | GitHub Actions |
+| Version Control | Git |
 
-### Design Decisions
+## Planned Architecture
 
-Document important architectural decisions and explain
-why specific technologies or design patterns were selected.
+The application will follow a modular architecture with
+separation of responsibilities across the following layers:
 
----
+- Presentation Layer
+- Application Layer
+- Domain Layer
+- Infrastructure Layer
 
-## Project Structure
+### Conceptual Workflow
 
-```text
-project-name/
-├── .github/
-│   ├── workflows/
-│   └── ISSUE_TEMPLATE/
-├── src/
-├── tests/
-├── docs/
-│   ├── architecture/
-│   └── screenshots/
-├── data/
-├── scripts/
-├── config/
-├── .env.example
-├── .gitignore
-├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── LICENSE
-└── README.md
+```mermaid
+flowchart TD
+    A[Excel or CSV Input] --> B[Data Ingestion]
+    B --> C[Data Normalization]
+    C --> D[Business Rules Engine]
+    D --> E[Valid Records]
+    D --> F[Invalid Records]
+    E --> G[Report Generation]
+    F --> G
+    G --> H[Excel Report]
+    G --> I[Processing Metrics]
+    G --> J[Audit Logs]
 ```
 
-Adapt this structure to the project's requirements
-and technology stack.
+## Project Objectives
 
----
+- Automate repetitive financial verification activities.
+- Improve data quality and consistency.
+- Standardize business validation procedures.
+- Provide operational traceability.
+- Demonstrate modular software architecture.
+- Implement reproducible testing and benchmarking.
+- Document the complete software development lifecycle.
+
+## Development Roadmap
+
+### Phase 1 - Project Foundation
+
+- [x] Define business problem and project objectives.
+- [x] Define project scope and preliminary requirements.
+- [x] Create GitHub repository.
+- [ ] Configure development environment.
+- [ ] Establish project structure.
+- [ ] Generate synthetic datasets.
+
+### Phase 2 - Core Validation Engine
+
+- [ ] Implement file ingestion.
+- [ ] Implement data normalization.
+- [ ] Define financial data models.
+- [ ] Implement business validation rules.
+- [ ] Implement duplicate detection.
+- [ ] Classify valid and invalid records.
+
+### Phase 3 - Reporting and Automation
+
+- [ ] Implement exception reporting.
+- [ ] Generate Excel reports.
+- [ ] Implement processing metrics.
+- [ ] Implement audit logging.
+- [ ] Develop command-line interface.
+
+### Phase 4 - Quality and DevOps
+
+- [ ] Implement unit tests.
+- [ ] Implement integration tests.
+- [ ] Measure code coverage.
+- [ ] Configure code quality checks.
+- [ ] Configure GitHub Actions.
+- [ ] Review security and privacy requirements.
+
+### Phase 5 - Performance and Release
+
+- [ ] Execute performance benchmarks.
+- [ ] Document measured results.
+- [ ] Complete technical documentation.
+- [ ] Add application screenshots.
+- [ ] Publish version 1.0.0.
 
 ## Getting Started
 
-### Prerequisites
+The project is currently under active development.
 
-List the required software, tools, and versions.
-
-- Required runtime.
-- Required package manager.
-- Required database or external services.
-
-### Installation
-
-1. Clone the repository.
-2. Install project dependencies.
-3. Configure environment variables.
-4. Initialize the application.
-
-<!-- Add project-specific commands here. -->
-
-### Environment Variables
-
-Create a local environment configuration based on
-the provided `.env.example` file, when applicable.
-
-| Variable | Description | Required |
-| --- | --- | --- |
-| VARIABLE_NAME | Variable description | Yes |
-
-Never commit real credentials or sensitive configuration.
-
----
-
-## Usage
-
-Explain how to execute and interact with the application.
-
-### Example
-
-<!-- Add commands, API requests, or usage examples. -->
-
-### Expected Output
-
-<!-- Describe the expected results. -->
-
----
+Installation instructions, configuration examples, and usage
+commands will be added as the implementation progresses.
 
 ## Testing
 
-Describe the testing strategy and quality assurance process.
+Automated unit and integration tests will be implemented
+throughout the development lifecycle.
 
-### Testing Strategy
-
-- Unit testing.
-- Integration testing.
-- Functional testing.
-- Edge case validation.
-
-### Running Tests
-
-<!-- Add the appropriate test execution commands. -->
-
-### Test Results
-
-| Metric | Result |
-| --- | --- |
-| Total tests | Not measured |
-| Passed | Not measured |
-| Failed | Not measured |
-| Code coverage | Not measured |
-
----
-
-## Screenshots
-
-Add screenshots or demonstrations of the application.
-
-<!-- Example:
-![Application Dashboard](docs/screenshots/dashboard.png)
--->
-
----
+Test results and code coverage metrics will be documented
+once they are available.
 
 ## Performance and Results
 
-Document measured results and compare the implemented
-solution against the original process or baseline.
+Performance benchmarks will be conducted using reproducible
+synthetic datasets of different sizes.
 
-| Metric | Baseline | Result | Improvement |
-| --- | --- | --- | --- |
-| Processing time | TBD | TBD | TBD |
-| Data accuracy | TBD | TBD | TBD |
-| Manual effort | TBD | TBD | TBD |
-
-### Measurement Methodology
-
-Explain how the results were measured, including the
-test environment, dataset, and evaluation criteria.
-
-Only report verified and reproducible results.
-
----
+No performance improvements or operational savings are
+claimed until actual measurements have been completed.
 
 ## Security and Data Privacy
 
-The project follows security and privacy practices
-appropriate to its scope.
+This project is an independent portfolio implementation
+using synthetic financial data.
 
-- Sensitive configuration is excluded from version control.
-- Credentials are managed through environment variables,
-  when applicable.
-- Input validation is implemented where required.
-- Dependencies should be reviewed regularly.
-- Only synthetic, authorized, or publicly available
-  datasets are used.
+It does not contain confidential employer information,
+proprietary source code, real customer records, or
+production credentials.
 
-For vulnerability reporting, refer to [SECURITY.md](SECURITY.md).
-
----
-
-## Limitations
-
-Document known limitations, technical constraints,
-and assumptions.
-
-- Limitation 1.
-- Limitation 2.
-- Limitation 3.
-
----
-
-## Roadmap
-
-### Version 1.0 — Minimum Viable Product
-
-- [ ] Define project requirements.
-- [ ] Implement core functionality.
-- [ ] Implement automated tests.
-- [ ] Complete technical documentation.
-- [ ] Publish initial release.
-
-### Future Improvements
-
-- [ ] Improve performance.
-- [ ] Extend functionality.
-- [ ] Improve deployment automation.
-
----
+See [SECURITY.md](SECURITY.md) for security reporting
+guidelines.
 
 ## Contributing
 
-Development guidelines, coding standards, and contribution
-instructions are available in [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development
+standards and contribution guidelines.
 
----
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for documented changes
+and release history.
 
 ## License
 
 This project is licensed under the MIT License.
 
-See the [LICENSE](LICENSE) file for details.
-
----
+See [LICENSE](LICENSE) for details.
 
 ## Author
 
 **Alejandro Espinoza Morales**
 
-Software Developer | Process Automation | Data Analytics |
+Software Developer | Automation & Data Analytics |
 Cloud & IT Solutions
 
-- GitHub: [alejandroespinoza-dev](https://github.com/alejandroespinoza-dev)
-- LinkedIn: [Alejandro Espinoza Morales](https://www.linkedin.com/in/alejandro-espinoza-morales-aaa408225/)
-- Email: [alejandro.espinoza.morales76@gmail.com](mailto:alejandro.espinoza.morales76@gmail.com)
-- Location: San José, Costa Rica
+- [GitHub](https://github.com/alejandroespinoza-dev)
+- [LinkedIn](https://www.linkedin.com/in/alejandro-espinoza-morales-aaa408225/)
 
 ---
 
-<p align="center">
-  <i>Continuous learning. Practical innovation. Measurable impact.</i>
-</p>
+Developed as an independent professional portfolio project
+focused on enterprise automation, software engineering,
+data quality, and operational efficiency.
