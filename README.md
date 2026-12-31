@@ -121,7 +121,7 @@ flowchart TD
 - [x] Define business problem and project objectives.
 - [x] Define project scope and preliminary requirements.
 - [x] Create GitHub repository.
-- [ ] Configure development environment.
+- [x] Configure development environment.
 - [ ] Establish project structure.
 - [ ] Generate synthetic datasets.
 
@@ -159,12 +159,58 @@ flowchart TD
 - [ ] Add application screenshots.
 - [ ] Publish version 1.0.0.
 
+
 ## Getting Started
 
-The project is currently under active development.
+### Prerequisites
 
-Installation instructions, configuration examples, and usage
-commands will be added as the implementation progresses.
+- Python 3.12
+- Git
+- Visual Studio Code (recommended)
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/alejandroespinoza-dev/enterprise-workflow-automation.git
+cd enterprise-workflow-automation
+```
+
+### Create a Virtual Environment
+
+Windows (PowerShell):
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux / macOS:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+```
+
+### Verify the Development Environment
+
+```bash
+python -m pip check
+python -m pytest -v
+python -m ruff check .
+python -m ruff format --check .
+```
+
+The application is currently under active development.
+Business workflow execution commands will be documented
+once the core functionality is implemented.
+
 
 ## Testing
 
