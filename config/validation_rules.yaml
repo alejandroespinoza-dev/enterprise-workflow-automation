@@ -1,0 +1,104 @@
+
+version: 1
+
+validation:
+  required_fields:
+    - transaction_id
+    - invoice_number
+    - vendor_id
+    - vendor_name
+    - department
+    - transaction_date
+    - due_date
+    - currency
+    - invoice_amount
+    - approved_amount
+    - approval_status
+    - payment_status
+    - processed_by
+
+  transaction_id_pattern: '^TXN-[0-9]{6}$'
+  invoice_number_pattern: '^INV-[0-9]{6}$'
+
+  allowed_currencies:
+    - USD
+    - CRC
+    - EUR
+
+  allowed_approval_statuses:
+    - Approved
+    - Pending
+    - Rejected
+
+  allowed_payment_statuses:
+    - Paid
+    - Unpaid
+
+  allowed_departments:
+    - Finance
+    - Operations
+    - Human Resources
+    - Information Technology
+    - Procurement
+    - Sales
+
+rules:
+  BR-001:
+    enabled: true
+    severity: High
+
+  BR-002:
+    enabled: true
+    severity: High
+
+  BR-003:
+    enabled: true
+    severity: Medium
+
+  BR-004:
+    enabled: true
+    severity: Medium
+
+  BR-005:
+    enabled: true
+    severity: High
+
+  BR-006:
+    enabled: true
+    severity: High
+
+  BR-007:
+    enabled: true
+    severity: High
+
+  BR-008:
+    enabled: true
+    severity: Medium
+
+  BR-009:
+    enabled: true
+    severity: Medium
+
+  BR-010:
+    enabled: true
+    severity: High
+
+  BR-011:
+    enabled: true
+    severity: Medium
+
+  BR-012:
+    enabled: true
+    severity: Medium
+
+  BR-013:
+    enabled: true
+    severity: High
+
+  BR-014:
+    enabled: true
+    severity: High
+
+  BR-015:
+    enabled: true
+    severity: High
