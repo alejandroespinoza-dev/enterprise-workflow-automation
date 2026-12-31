@@ -243,7 +243,6 @@ from version control.
 For additional information, see the
 [Synthetic Data Documentation](docs/synthetic_data.md).
 
-
 ## Financial Validation Engine
 
 The application supports configurable financial validation
@@ -268,6 +267,48 @@ python scripts/validate_dataset.py --input data/samples/financial_records_100_se
 - Automated unit and integration testing.
 
 See the [Validation Engine Documentation](docs/validation_engine.md)
+for implementation details.
+
+
+## Automated Excel Reporting
+
+Enterprise Workflow Automation transforms financial
+validation results into professional Excel reports
+designed for operational analysis and quality assurance.
+
+### Generate a Report
+
+```bash
+python scripts/generate_report.py --input data/samples/financial_records_100_seed_42_errors_0p2.csv
+```
+
+Generated reports are stored in:
+
+    output/reports/
+
+### Executive Summary
+
+![Executive Summary](docs/screenshots/01-executive-summary.png)
+
+### Exception Reporting
+
+![Exception Reporting](docs/screenshots/04-exception-report.png)
+
+### Business Rule Statistics
+
+![Business Rule Statistics](docs/screenshots/05-rule-statistics.png)
+
+### Report Capabilities
+
+- Executive dashboards and validation KPIs.
+- Valid and invalid financial record classification.
+- Detailed exception reporting.
+- Business rule statistics.
+- Execution metadata and traceability.
+- Native Excel visualizations.
+- Automated workbook generation.
+
+See the [Excel Reporting Documentation](docs/excel_reporting.md)
 for implementation details.
 
 ## Testing
@@ -306,6 +347,7 @@ guidelines.
 - [ADR-001: Modular Layered Architecture](docs/architecture/adr/ADR-001-layered-architecture.md)
 - [Synthetic Data Documentation](docs/synthetic_data.md)
 - [Validation Engine Documentation](docs/validation_engine.md)
+- [Excel Reporting Documentation](docs/excel_reporting.md)
 
 ## Contributing
 
