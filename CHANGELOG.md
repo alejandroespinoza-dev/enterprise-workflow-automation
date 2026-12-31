@@ -1,0 +1,104 @@
+
+# Changelog
+
+All notable changes to this project will be documented
+in this file.
+
+The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+<!--
+VERSION RELEASE TEMPLATE
+
+When publishing a new release, move the relevant changes
+from the Unreleased section into a new version section.
+
+Use the following structure:
+
+## [X.Y.Z] - YYYY-MM-DD
+
+### Added
+- New features and capabilities.
+
+### Changed
+- Changes to existing functionality.
+
+### Deprecated
+- Features scheduled for removal.
+
+### Removed
+- Features that have been removed.
+
+### Fixed
+- Bug fixes and error corrections.
+
+### Security
+- Security improvements and vulnerability fixes.
+
+Remove empty categories from published releases.
+Keep the most recent version at the top.
+Use ISO 8601 dates (YYYY-MM-DD).
+Document notable changes rather than individual commits.
+-->
+
+<!--
+VERSIONING GUIDELINES
+
+MAJOR (X.0.0)
+Incompatible changes to the public API.
+
+MINOR (0.Y.0)
+New functionality that remains backward compatible.
+
+PATCH (0.0.Z)
+Backward-compatible bug fixes.
+
+During initial development, use versions in the 0.y.z
+range. The public API may change during this stage.
+
+PRE-RELEASE EXAMPLES
+
+1.0.0-alpha.1
+1.0.0-beta.1
+1.0.0-rc.1
+
+RELEASE CHECKLIST
+
+- Review and finalize notable changes.
+- Run automated tests.
+- Verify documentation.
+- Review dependencies and security considerations.
+- Update application version metadata.
+- Update this changelog.
+- Create a Git tag.
+- Publish the GitHub release.
+-->
+
+<!--
+RELEASE COMPARISON LINKS
+
+Replace OWNER and REPOSITORY with the actual values
+when creating a project from this template.
+
+[Unreleased]: https://github.com/OWNER/REPOSITORY/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/OWNER/REPOSITORY/releases/tag/v1.0.0
+
+Only activate these links after the corresponding
+Git tags and releases have been created.
+-->
