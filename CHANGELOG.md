@@ -35,11 +35,24 @@ and this project adheres to
 - Added system architecture documentation and Mermaid diagrams.
 - Added the initial Architecture Decision Record.
 - Documented the project charter and system requirements.
+- Added reproducible synthetic financial dataset generation.
+- Added configurable dataset sizes, random seeds, and anomaly rates.
+- Added controlled anomaly scenarios for fifteen business rules.
+- Added CSV and Excel dataset export capabilities.
+- Added JSON anomaly manifests for validation traceability.
+- Added a command-line dataset generation utility.
+- Added synthetic data generation and export tests.
+- Added public demonstration datasets.
+- Added synthetic data documentation.
 
 ### Changed
 
 - Customized the environment configuration template for financial workflow automation.
 - Updated the README with development environment setup instructions.
+- Updated architecture documentation with synthetic data infrastructure.
+- Updated the README with dataset generation instructions.
+- Updated the development roadmap.
+- Updated Git ignore rules for generated datasets.
 
 ### Deprecated
 

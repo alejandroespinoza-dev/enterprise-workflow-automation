@@ -70,6 +70,20 @@ Excel reporting, and logging.
 
 Infrastructure adapters implement application-defined ports.
 
+### Synthetic Data Infrastructure
+
+The synthetic data infrastructure consists of two modules:
+
+- `synthetic_data.py`: generates reproducible financial records
+  and injects controlled business rule anomalies.
+- `dataset_exporter.py`: exports generated records to CSV,
+  Excel, and JSON manifest files.
+
+The generation process is independent of the validation engine.
+
+The `scripts/generate_dataset.py` utility provides command-line
+access to dataset generation.
+
 ## 6. Domain Model
 
 ```mermaid

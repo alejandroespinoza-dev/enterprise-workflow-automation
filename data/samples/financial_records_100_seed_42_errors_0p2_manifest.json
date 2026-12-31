@@ -1,0 +1,193 @@
+{
+    "dataset_type": "synthetic",
+    "configuration": {
+        "record_count": 100,
+        "error_rate": 0.2,
+        "seed": 42
+    },
+    "total_records": 100,
+    "injected_record_count": 20,
+    "injected_anomaly_count": 20,
+    "anomalies": [
+        {
+            "source_row": 9,
+            "original_transaction_id": "TXN-000008",
+            "rule_id": "BR-002",
+            "field_name": "transaction_id",
+            "original_value": "TXN-000008",
+            "injected_value": "TXN-000045",
+            "related_source_row": 46
+        },
+        {
+            "source_row": 14,
+            "original_transaction_id": "TXN-000013",
+            "rule_id": "BR-006",
+            "field_name": "approved_amount",
+            "original_value": "0.00",
+            "injected_value": "NOT_NUMERIC",
+            "related_source_row": null
+        },
+        {
+            "source_row": 28,
+            "original_transaction_id": "TXN-000027",
+            "rule_id": "BR-010",
+            "field_name": "approval_status",
+            "original_value": "Approved",
+            "injected_value": "Unknown",
+            "related_source_row": null
+        },
+        {
+            "source_row": 29,
+            "original_transaction_id": "TXN-000028",
+            "rule_id": "BR-014",
+            "field_name": "approved_amount",
+            "original_value": "5094.55",
+            "injected_value": "5194.55",
+            "related_source_row": null
+        },
+        {
+            "source_row": 30,
+            "original_transaction_id": "TXN-000029",
+            "rule_id": "BR-006",
+            "field_name": "approved_amount",
+            "original_value": "11769.34",
+            "injected_value": "NOT_NUMERIC",
+            "related_source_row": null
+        },
+        {
+            "source_row": 40,
+            "original_transaction_id": "TXN-000039",
+            "rule_id": "BR-008",
+            "field_name": "transaction_date",
+            "original_value": "2026-05-16",
+            "injected_value": "2026-02-30",
+            "related_source_row": null
+        },
+        {
+            "source_row": 41,
+            "original_transaction_id": "TXN-000040",
+            "rule_id": "BR-012",
+            "field_name": "department",
+            "original_value": "Sales",
+            "injected_value": "Unknown Department",
+            "related_source_row": null
+        },
+        {
+            "source_row": 50,
+            "original_transaction_id": "TXN-000049",
+            "rule_id": "BR-015",
+            "field_name": "payment_status",
+            "original_value": "Unpaid",
+            "injected_value": "Paid",
+            "related_source_row": null
+        },
+        {
+            "source_row": 56,
+            "original_transaction_id": "TXN-000055",
+            "rule_id": "BR-009",
+            "field_name": "due_date",
+            "original_value": "2026-08-27",
+            "injected_value": "2026-08-07",
+            "related_source_row": null
+        },
+        {
+            "source_row": 58,
+            "original_transaction_id": "TXN-000057",
+            "rule_id": "BR-001",
+            "field_name": "invoice_number",
+            "original_value": "INV-000057",
+            "injected_value": null,
+            "related_source_row": null
+        },
+        {
+            "source_row": 59,
+            "original_transaction_id": "TXN-000058",
+            "rule_id": "BR-014",
+            "field_name": "approved_amount",
+            "original_value": "35279.59",
+            "injected_value": "35379.59",
+            "related_source_row": null
+        },
+        {
+            "source_row": 68,
+            "original_transaction_id": "TXN-000067",
+            "rule_id": "BR-010",
+            "field_name": "approval_status",
+            "original_value": "Approved",
+            "injected_value": "Unknown",
+            "related_source_row": null
+        },
+        {
+            "source_row": 74,
+            "original_transaction_id": "TXN-000073",
+            "rule_id": "BR-004",
+            "field_name": "invoice_number",
+            "original_value": "INV-000073",
+            "injected_value": "INVALID-INVOICE",
+            "related_source_row": null
+        },
+        {
+            "source_row": 77,
+            "original_transaction_id": "TXN-000076",
+            "rule_id": "BR-013",
+            "field_name": "document_reference",
+            "original_value": "DOC-000076",
+            "injected_value": null,
+            "related_source_row": null
+        },
+        {
+            "source_row": 80,
+            "original_transaction_id": "TXN-000079",
+            "rule_id": "BR-011",
+            "field_name": "payment_status",
+            "original_value": "Paid",
+            "injected_value": "Unknown",
+            "related_source_row": null
+        },
+        {
+            "source_row": 81,
+            "original_transaction_id": "TXN-000080",
+            "rule_id": "BR-003",
+            "field_name": "transaction_id",
+            "original_value": "TXN-000080",
+            "injected_value": "INVALID-80",
+            "related_source_row": null
+        },
+        {
+            "source_row": 82,
+            "original_transaction_id": "TXN-000081",
+            "rule_id": "BR-015",
+            "field_name": "payment_status",
+            "original_value": "Unpaid",
+            "injected_value": "Paid",
+            "related_source_row": null
+        },
+        {
+            "source_row": 96,
+            "original_transaction_id": "TXN-000095",
+            "rule_id": "BR-005",
+            "field_name": "invoice_amount",
+            "original_value": "44019.73",
+            "injected_value": "-100.00",
+            "related_source_row": null
+        },
+        {
+            "source_row": 99,
+            "original_transaction_id": "TXN-000098",
+            "rule_id": "BR-007",
+            "field_name": "currency",
+            "original_value": "CRC",
+            "injected_value": "XYZ",
+            "related_source_row": null
+        },
+        {
+            "source_row": 101,
+            "original_transaction_id": "TXN-000100",
+            "rule_id": "BR-007",
+            "field_name": "currency",
+            "original_value": "EUR",
+            "injected_value": "XYZ",
+            "related_source_row": null
+        }
+    ]
+}

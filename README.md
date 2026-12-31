@@ -123,7 +123,7 @@ flowchart TD
 - [x] Create GitHub repository.
 - [x] Configure development environment.
 - [x] Establish project structure.
-- [ ] Generate synthetic datasets.
+- [x] Generate synthetic datasets.
 
 ### Phase 2 - Core Validation Engine
 
@@ -212,6 +212,35 @@ Business workflow execution commands will be documented
 once the core functionality is implemented.
 
 
+## Synthetic Data Generation
+
+The project includes a reproducible synthetic financial
+dataset generator supporting CSV and Excel exports.
+
+### Generate a Dataset
+
+```bash
+python scripts/generate_dataset.py --records 1000 --error-rate 0.10 --seed 42 --format both
+```
+
+### Supported Capabilities
+
+- Configurable dataset sizes up to 100,000 records.
+- Reproducible random seeds.
+- Controlled financial anomaly injection.
+- Fifteen business rule anomaly scenarios.
+- CSV and Excel export.
+- JSON anomaly manifests.
+
+Small demonstration datasets are available in
+[data/samples](data/samples).
+
+Larger datasets can be generated locally and are excluded
+from version control.
+
+For additional information, see the
+[Synthetic Data Documentation](docs/synthetic_data.md).
+
 ## Testing
 
 Automated unit and integration tests will be implemented
@@ -246,6 +275,7 @@ guidelines.
 - [System Requirements](docs/requirements.md)
 - [System Architecture](docs/architecture/architecture.md)
 - [ADR-001: Modular Layered Architecture](docs/architecture/adr/ADR-001-layered-architecture.md)
+- [Synthetic Data Documentation](docs/synthetic_data.md)
 
 ## Contributing
 
