@@ -308,6 +308,7 @@ kubeconfig.local
 /data/processed/
 /reports/generated/
 /outputs/
+output/
 
 # Microsoft Office temporary files
 ~$*.xlsx
