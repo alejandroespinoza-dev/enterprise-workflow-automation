@@ -345,6 +345,9 @@ temp/
 /docs/_build/
 /site/
 
+# Generated synthetic datasets
+/data/synthetic/*
+!/data/synthetic/.gitkeep
 
 # ============================================================
 # END OF GITIGNORE
