@@ -44,6 +44,18 @@ and this project adheres to
 - Added synthetic data generation and export tests.
 - Added public demonstration datasets.
 - Added synthetic data documentation.
+- Added CSV and Excel financial dataset readers.
+- Added input schema verification.
+- Added financial record normalization.
+- Added validated YAML business rule configuration.
+- Implemented fifteen configurable business validation rules.
+- Added frequency-based duplicate transaction detection.
+- Added structured validation metrics and exception aggregation.
+- Added financial validation workflow orchestration.
+- Added a command-line validation utility.
+- Added validation unit and integration tests.
+- Added synthetic anomaly detection verification.
+- Added financial validation engine documentation.
 
 ### Changed
 
@@ -53,6 +65,9 @@ and this project adheres to
 - Updated the README with dataset generation instructions.
 - Updated the development roadmap.
 - Updated Git ignore rules for generated datasets.
+- Updated the README with financial validation instructions.
+- Updated architecture documentation and implementation status.
+- Updated the development roadmap.
 
 ### Deprecated
 

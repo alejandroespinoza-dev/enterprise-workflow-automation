@@ -125,14 +125,16 @@ flowchart TD
 - [x] Establish project structure.
 - [x] Generate synthetic datasets.
 
-### Phase 2 - Core Validation Engine
+### Phase 2 - Financial Validation Engine
 
-- [ ] Implement file ingestion.
-- [ ] Implement data normalization.
-- [ ] Define financial data models.
-- [ ] Implement business validation rules.
-- [ ] Implement duplicate detection.
-- [ ] Classify valid and invalid records.
+- [x] Implement CSV and Excel dataset readers.
+- [x] Implement financial record normalization.
+- [x] Implement YAML configuration management.
+- [x] Implement fifteen business validation rules.
+- [x] Implement duplicate transaction detection.
+- [x] Implement validation workflow orchestration.
+- [x] Implement automated validation tests.
+- [ ] Generate automated Excel reports.
 
 ### Phase 3 - Reporting and Automation
 
@@ -241,6 +243,33 @@ from version control.
 For additional information, see the
 [Synthetic Data Documentation](docs/synthetic_data.md).
 
+
+## Financial Validation Engine
+
+The application supports configurable financial validation
+using fifteen business rules, structured exception detection,
+and dataset-level duplicate analysis.
+
+### Validate a Dataset
+
+```bash
+python scripts/validate_dataset.py --input data/samples/financial_records_100_seed_42_errors_0p2.csv
+```
+
+### Supported Capabilities
+
+- CSV and Excel ingestion.
+- Input schema verification.
+- Financial record normalization.
+- Configurable YAML business rules.
+- Duplicate transaction detection.
+- Multiple violations per record.
+- Aggregated validation statistics.
+- Automated unit and integration testing.
+
+See the [Validation Engine Documentation](docs/validation_engine.md)
+for implementation details.
+
 ## Testing
 
 Automated unit and integration tests will be implemented
@@ -276,6 +305,7 @@ guidelines.
 - [System Architecture](docs/architecture/architecture.md)
 - [ADR-001: Modular Layered Architecture](docs/architecture/adr/ADR-001-layered-architecture.md)
 - [Synthetic Data Documentation](docs/synthetic_data.md)
+- [Validation Engine Documentation](docs/validation_engine.md)
 
 ## Contributing
 
