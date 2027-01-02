@@ -60,26 +60,38 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 minversion = "8.0"
+
 testpaths = ["tests"]
-addopts = "-ra --strict-markers --strict-config"
+
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--strict-config",
+]
 
 markers = [
     "unit: isolated unit tests",
-    "integration: integration tests",
-    "performance: performance benchmark tests"
+    "integration: component integration tests",
+    "e2e: end-to-end application tests",
+    "regression: regression tests",
+    "security: security and privacy tests",
+    "smoke: essential application smoke tests",
+    "performance: performance benchmark tests",
 ]
 
 [tool.coverage.run]
 source = ["enterprise_automation"]
 branch = true
+relative_files = true
 
 [tool.coverage.report]
 show_missing = true
 skip_covered = false
 precision = 2
-exclude_lines = [
+
+exclude_also = [
     "pragma: no cover",
-    "if TYPE_CHECKING:"
+    "if TYPE_CHECKING:",
 ]
 
 [tool.coverage.html]
