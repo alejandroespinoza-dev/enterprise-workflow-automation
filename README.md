@@ -311,6 +311,43 @@ Generated reports are stored in:
 See the [Excel Reporting Documentation](docs/excel_reporting.md)
 for implementation details.
 
+
+## Operational Logging and Error Handling
+
+Enterprise Workflow Automation provides structured
+operational logging, execution traceability, and
+controlled application error handling.
+
+### Logging Capabilities
+
+- Structured JSON Lines logging.
+- Human-readable console messages.
+- Unique execution identifiers.
+- Validation run correlation.
+- Automatic log rotation.
+- Configurable logging levels.
+- Controlled error messages and exit codes.
+- Privacy-conscious operational metadata.
+
+### Generate a Report with Logging
+
+    python scripts/generate_report.py --input records.csv --log-level INFO
+
+Application logs are stored in:
+
+    logs/application.jsonl
+
+### Structured Operational Logging
+
+![Structured Logging](docs/screenshots/07-structured-logging.png)
+
+### Controlled Error Handling
+
+![Error Handling](docs/screenshots/09-error-handling.png)
+
+See the [Logging and Error Handling Documentation](docs/logging_and_error_handling.md)
+for implementation details.
+
 ## Testing
 
 Automated unit and integration tests will be implemented
@@ -348,6 +385,7 @@ guidelines.
 - [Synthetic Data Documentation](docs/synthetic_data.md)
 - [Validation Engine Documentation](docs/validation_engine.md)
 - [Excel Reporting Documentation](docs/excel_reporting.md)
+- [Logging and Error Handling](docs/logging_and_error_handling.md)
 
 ## Contributing
 
