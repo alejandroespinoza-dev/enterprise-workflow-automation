@@ -4,6 +4,12 @@
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.15.3-blue)
+![Tests](https://img.shields.io/badge/Tests-286%20Passed-brightgreen)
+![Coverage](https://img.shields.io/badge/Coverage-97.79%25-brightgreen)
+![Quality Gates](https://img.shields.io/badge/Quality%20Gates-4%2F4-brightgreen)
+![Business Rules](https://img.shields.io/badge/Business%20Rules-15-blue)
+![Code Style](https://img.shields.io/badge/Code%20Style-Ruff-black)
 
 A Python-based enterprise automation solution designed to
 streamline financial data processing, business rule validation,
@@ -347,6 +353,68 @@ Application logs are stored in:
 
 See the [Logging and Error Handling Documentation](docs/logging_and_error_handling.md)
 for implementation details.
+
+
+## Quality Assurance and Automated Testing
+
+Enterprise Workflow Automation implements a
+structured software quality assurance strategy
+supported by automated testing, code coverage
+analysis, and reproducible quality gates.
+
+### Testing Capabilities
+
+- Unit testing.
+- Integration testing.
+- End-to-end command-line testing.
+- Regression testing.
+- Security and privacy testing.
+- Boundary value analysis.
+- Negative scenario verification.
+- Branch coverage analysis.
+- Requirements traceability.
+
+### Execute All Quality Checks
+
+    python scripts/quality_check.py
+
+### Execute Automated Tests
+
+    python -m pytest -v
+
+### Generate Code Coverage
+
+    python -m pytest --cov=enterprise_automation --cov-branch --cov-report=html
+
+### Quality Standards
+
+| Quality Metric | Required Standard |
+| --- | --- |
+| Automated test pass rate | 100% |
+| Combined code coverage | At least 85% |
+| Linting errors | 0 |
+| Formatting violations | 0 |
+| Dependency conflicts | 0 |
+
+### Automated Test Results
+
+![Automated Test Results](docs/screenshots/11-automated-test-results.png)
+
+### Code Coverage
+
+![Code Coverage Report](docs/screenshots/12-code-coverage-report.png)
+
+### Quality Gates
+
+![Quality Gates](docs/screenshots/13-quality-gates.png)
+
+### QA Documentation
+
+- [Testing Strategy](docs/qa/test_strategy.md)
+- [Test Plan](docs/qa/test_plan.md)
+- [Test Case Catalog](docs/qa/test_cases.md)
+- [Requirements Traceability Matrix](docs/qa/traceability_matrix.md)
+- [Test Execution Report](docs/qa/test_execution_report.md)
 
 ## Testing
 
